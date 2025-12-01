@@ -1,0 +1,27 @@
+Flowchart Description
+
+Start
+
+→ Display Instructions
+
+→ Load First Question
+
+→ Start Timer (if used)
+
+→ Get User Answer
+
+→ Check Answer
+
+If correct → Add point → Show “Correct!”
+
+If incorrect → Show “Incorrect”
+
+→ More Questions?
+
+Yes → Load next question and repeat
+
+No → Proceed to Final Score
+
+→ Display Final Score
+
+→ End Program
